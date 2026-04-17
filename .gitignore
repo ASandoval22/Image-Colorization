@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+.DS_Store
+colorization_dataset/
+*.pth
+*.npy
+dataset/
+face-dataset/
+*.onnx
+*_loss_fn.png

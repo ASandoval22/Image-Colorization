@@ -1,0 +1,10 @@
+numpy==1.26.0
+kagglehub
+torchvision
+tqdm
+torch
+matplotlib
+Pillow
+opencv-python
+scikit-image
+torchmetrics
